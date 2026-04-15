@@ -14,3 +14,11 @@ const map = new mapboxgl.Map({
     center: [-73.9409768, 40.7472734] // center the map on this longitude and latitude
 
 });
+//The New York Irish Center
+const marker1 = new mapboxgl.Marker()
+    .setLngLat([-73.9555789, 40.7420884])
+    .addTo(map);
+//CultureLab
+const marker2 = new mapboxgl.Marker()
+    .setLngLat([-73.95705, 40.7474966])
+    .addTo(map);
