@@ -18,73 +18,87 @@ const map = new mapboxgl.Map({
 //create the popup
 const popup1 = new mapboxgl.Popup({ offset: 25 }).setHTML(`
         <h3>New York Irish Center</h3>
-    <p>Your description here.</p>
-    <a class="popup-learn-more" href="https://your-website.com" target="_blank">Learn More</a>
+    <p>Cultural programming; Performaing arts venue</p>
+    <p>Contact:  (718) 482-0909 </p>
+    <a class="popup-learn-more" href="https://www.newyorkirishcenter.org/" target="_blank">Learn More</a>
 `);
 const popup2 = new mapboxgl.Popup({ offset: 25 }).setHTML(`
         <h3>Culture Lab</h3>
-    <p>Your description here.</p>
-    <a class="popup-learn-more" href="https://your-website.com" target="_blank">Learn More</a>
+    <p>Art gallery; Performing arts venue; Event space; Community Center</p>
+    <p>Contact:  (347) 848-0030 </p>
+    <a class="popup-learn-more" href="https://www.culturelablic.org/" target="_blank">Learn More</a>
 `);
 const popup3 = new mapboxgl.Popup({ offset: 25 }).setHTML(`
         <h3>Riis Settlement</h3>
-    <p>Your description here.</p>
-    <a class="popup-learn-more" href="https://your-website.com" target="_blank">Learn More</a>
+    <p>Youth and young adult programming</p>
+    <p>Contact:  (718)-786-3131 </p>
+    <a class="popup-learn-more" href="https://www.riissettlement.org/program/ravenswood-cornerstone/" target="_blank">Learn More</a>
 `);
 const popup4 = new mapboxgl.Popup({ offset: 25 }).setHTML(`
         <h3>LIC Partnership</h3>
-    <p>Your description here.</p>
-    <a class="popup-learn-more" href="https://your-website.com" target="_blank">Learn More</a>
+    <p>Business services; Community engagement; Management of the LIC BID and LIC IBZ</p>
+    <p>Contact:  (718) 786-5300 </p>
+    <a class="popup-learn-more" href="https://www.longislandcityqueens.com/" target="_blank">Learn More</a>
 `);
 const popup5 = new mapboxgl.Popup({ offset: 25 }).setHTML(`
         <h3>LIC Artists</h3>
-    <p>Your description here.</p>
-    <a class="popup-learn-more" href="https://your-website.com" target="_blank">Learn More</a>
+    <p>Cultural programming; Art gallery</p>
+    <p>Contact:  (347) 743-4132 </p>
+    <a class="popup-learn-more" href="https://www.licartists.org/" target="_blank">Learn More</a>
 `);
 const popup6 = new mapboxgl.Popup({ offset: 25 }).setHTML(`
         <h3>Trader Joe\s</h3>
-    <p>Your description here.</p>
-    <a class="popup-learn-more" href="https://your-website.com" target="_blank">Learn More</a>
+    <p>Grocery store; Community info bulletin</p>
+    <p>Contact:  (718) 472-2672 </p>
+    <a class="popup-learn-more" href="https://locations.traderjoes.com/ny/queens/565/" target="_blank">Learn More</a>
 `);
 const popup7 = new mapboxgl.Popup({ offset: 25 }).setHTML(`
         <h3>Queens Public Library at Hunter\s Point</h3>
-    <p>Your description here.</p>
-    <a class="popup-learn-more" href="https://your-website.com" target="_blank">Learn More</a>
+    <p>Library services; Community programming</p>
+    <p>Contact:  (718) 707-9944 </p>
+    <a class="popup-learn-more" href="https://www.queenslibrary.org/" target="_blank">Learn More</a>
 `);
 const popup8 = new mapboxgl.Popup({ offset: 25 }).setHTML(`
         <h3>Queens Public Library at Long Island City</h3>
-    <p>Your description here.</p>
-    <a class="popup-learn-more" href="https://your-website.com" target="_blank">Learn More</a>
+    <p>Library services; Community programming</p>
+    <p>Contact:  (718) 752-3700 </p>
+    <a class="popup-learn-more" href="https://www.queenslibrary.org/" target="_blank">Learn More</a>
 `);
 const popup9 = new mapboxgl.Popup({ offset: 25 }).setHTML(`
         <h3>Murray Playground</h3>
-    <p>Your description here.</p>
-    <a class="popup-learn-more" href="https://your-website.com" target="_blank">Learn More</a>
+    <p>Public playground; Public restrooms; Public showers</p>
+    <p>Contact:  (212) 639-9675 </p>
+    <a class="popup-learn-more" href="https://www.nycgovparks.org/parks/murray-playground/" target="_blank">Learn More</a>
 `);
 const popup10 = new mapboxgl.Popup({ offset: 25 }).setHTML(`
         <h3>Hunter\s Point South</h3>
-    <p>Your description here.</p>
-    <a class="popup-learn-more" href="https://your-website.com" target="_blank">Learn More</a>
+    <p>Public park; Public restrooms; Wifi hotspots</p>
+    <p>Contact:  (212) 639-9675 </p>
+    <a class="popup-learn-more" href="https://www.nycgovparks.org/parks/hunters-point-south-park" target="_blank">Learn More</a>
 `);
 const popup11 = new mapboxgl.Popup({ offset: 25 }).setHTML(`
         <h3>Gantry Plaza State Park</h3>
-    <p>Your description here.</p>
-    <a class="popup-learn-more" href="https://your-website.com" target="_blank">Learn More</a>
+    <p>Public park; Spray pads</p>
+    <p>Contact:  (718) 786-6385 </p>
+    <a class="popup-learn-more" href="https://parks.ny.gov/visit/state-parks/gantry-plaza-state-park" target="_blank">Learn More</a>
 `);
 const popup12 = new mapboxgl.Popup({ offset: 25 }).setHTML(`
         <h3>Aviation High School</h3>
-    <p>Your description here.</p>
-    <a class="popup-learn-more" href="https://your-website.com" target="_blank">Learn More</a>
+    <p>Public high school</p>
+    <p>Contact:  (718) 361-2032 </p>
+    <a class="popup-learn-more" href="https://www.aviationhs.net/" target="_blank">Learn More</a>
 `);
 const popup13 = new mapboxgl.Popup({ offset: 25 }).setHTML(`
         <h3>Frank Sinatra High School</h3>
-    <p>Your description here.</p>
-    <a class="popup-learn-more" href="https://your-website.com" target="_blank">Learn More</a>
+    <p>Public high school</p>
+    <p>Contact:  (718) 361-9920 </p>
+    <a class="popup-learn-more" href="https://franksinatraschoolofthearts.org/" target="_blank">Learn More</a>
 `);
 const popup14 = new mapboxgl.Popup({ offset: 25 }).setHTML(`
         <h3>Queensbridge Park</h3>
-    <p>Your description here.</p>
-    <a class="popup-learn-more" href="https://your-website.com" target="_blank">Learn More</a>
+    <p>Public park; Public restrooms; Spray showers</p>
+    <p>Contact:  (212) 639-9675 </p>
+    <a class="popup-learn-more" href="https://www.nycgovparks.org/parks/queensbridgepark" target="_blank">Learn More</a>
 `);
 
 //The New York Irish Center
