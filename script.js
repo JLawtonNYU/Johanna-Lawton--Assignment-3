@@ -14,11 +14,18 @@ const map = new mapboxgl.Map({
     center: [-73.94877, 40.74503] // center the map on this longitude and latitude
 
 });
+
+//create the popup
+    const popup1 = new mapboxgl.Popup({ offset: 25 }).setText(
+        'The New York Irish Center: Cultural Programming, Performing Arts Venue'
+    );
+
 //The New York Irish Center
 const marker1 = new mapboxgl.Marker({
     color: 'purple',
 })
     .setLngLat([-73.95315, 40.74221])
+    .setPopup(popup1)
     .addTo(map);
 //CultureLab
 const marker2 = new mapboxgl.Marker({
