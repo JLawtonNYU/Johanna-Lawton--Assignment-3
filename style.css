@@ -7,3 +7,38 @@ body, html {
 #map-container {
     height: 100%;
 }
+
+/* Popup container */
+.mapboxgl-popup-content {
+    font-size: 16px;
+    text-align: center;
+    padding: 15px;
+    max-width: 250px;
+}
+
+/* Bold header */
+.mapboxgl-popup-content h3 {
+    font-weight: bold;
+    margin: 0 0 8px 0;
+}
+
+/* Body text */
+.mapboxgl-popup-content p {
+    margin: 0 0 12px 0;
+}
+
+/* Learn More button */
+.popup-learn-more {
+    display: inline-block;
+    background-color: #3a86ff;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.popup-learn-more:hover {
+    background-color: #265dcb;
+}
