@@ -10,7 +10,7 @@ const map = new mapboxgl.Map({
         }
     },
     projection: 'globe', // display the map as a globe
-    zoom: 13.6, // initial zoom level, 0 is the world view, higher values zoom in
+    zoom: 13, // initial zoom level, 0 is the world view, higher values zoom in
     center: [-73.94877, 40.74503] // center the map on this longitude and latitude
 
 });
