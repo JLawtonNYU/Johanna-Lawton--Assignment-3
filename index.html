@@ -16,8 +16,9 @@
     <div id="map-wrapper">
         <div id="map-title">Long Island City Community Assets</div>
         <div id="map-legend">
-            <h4>Legend</h4>
-            <div class="legend-item"><span class="legend-dot" style="background-color: #982649;"></span> Cultural Centers
+            <h4>Asset Types</h4>
+            <div class="legend-item"><span class="legend-dot" style="background-color: #982649;"></span> Cultural
+                Centers
             </div>
             <div class="legend-item"><span class="legend-dot" style="background-color: #073B3A;"></span> Parks</div>
             <div class="legend-item"><span class="legend-dot" style="background-color: #95D9C3;"></span> Information
@@ -26,6 +27,18 @@
             <div class="legend-item"><span class="legend-dot" style="background-color: #F0803C;"></span> Libraries</div>
         </div>
         <div id="map-container"></div>
+        <div id="map-overlay"></div>
+        <div id="info-modal">
+            <button id="modal-close">✕</button>
+            <h2>About: Long Island City Community Assets</h2>
+            <p>The points on this map represent existing community assets in the Long Island City neighborhood in
+                Queens. These assets were identified by LIC residents as places that help the community before, during,
+                or after an emergency. They serve as information hubs where neighbors share knowledge and resources with
+                each other, safe shelter from major storms or heat waves, and social infrastructure where residents get
+                to know one another. Click on a point on the map to learn more about the location.</p>
+        </div>
+
+        <button id="info-button">i</button>
     </div>
     <script src="script.js"></script>
 </body>

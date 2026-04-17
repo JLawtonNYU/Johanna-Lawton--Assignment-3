@@ -200,3 +200,43 @@ const marker14 = new mapboxgl.Marker({
     .setLngLat([-73.94856, 40.75625])
     .setPopup(popup14)
     .addTo(map);
+
+const modal = document.getElementById('info-modal');
+const closeBtn = document.getElementById('modal-close');
+const infoBtn = document.getElementById('info-button');
+
+closeBtn.addEventListener('click', () => {
+    modal.style.display = 'none';
+});
+
+infoBtn.addEventListener('click', () => {
+    modal.style.display = 'block';
+});
+document.addEventListener('DOMContentLoaded', () => {
+    const modal = document.getElementById('info-modal');
+    const closeBtn = document.getElementById('modal-close');
+    const infoBtn = document.getElementById('info-button');
+    const overlay = document.getElementById('map-overlay');
+
+    // Show overlay and hide button on load
+    overlay.style.display = 'block';
+    infoBtn.style.display = 'none';
+
+    closeBtn.addEventListener('click', () => {
+        modal.style.display = 'none';
+        overlay.style.display = 'none';
+        infoBtn.style.display = 'block';
+    });
+
+    infoBtn.addEventListener('click', () => {
+        modal.style.display = 'block';
+        overlay.style.display = 'block';
+        infoBtn.style.display = 'none';
+    });
+
+    overlay.addEventListener('click', () => {
+        modal.style.display = 'none';
+        overlay.style.display = 'none';
+        infoBtn.style.display = 'block';
+    });
+});
