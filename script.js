@@ -14,6 +14,7 @@ const map = new mapboxgl.Map({
     center: [-73.94877, 40.74503] // center the map on this longitude and latitude
 
 });
+map.addControl(new mapboxgl.NavigationControl());
 
 //create the popup
 const popup1 = new mapboxgl.Popup({ offset: 25 }).setHTML(`
@@ -103,98 +104,98 @@ const popup14 = new mapboxgl.Popup({ offset: 25 }).setHTML(`
 
 //The New York Irish Center
 const marker1 = new mapboxgl.Marker({
-    color: 'purple',
+    color: '#982649',
 })
     .setLngLat([-73.95315, 40.74221])
     .setPopup(popup1)
     .addTo(map);
 //CultureLab
 const marker2 = new mapboxgl.Marker({
-    color: 'purple',
+    color: '#982649',
 })
     .setLngLat([-73.95475, 40.74757])
     .setPopup(popup2)
     .addTo(map);
 //Riis Settlement
 const marker3 = new mapboxgl.Marker({
-    color: 'yellow',
+    color: '#95D9C3',
 })
     .setLngLat([-73.94295, 40.75471])
     .setPopup(popup3)
     .addTo(map);
 //LIC Partnership
 const marker4 = new mapboxgl.Marker({
-    color: 'yellow',
+    color: '#95D9C3',
 })
     .setLngLat([-73.93897, 40.75056])
     .setPopup(popup4)
     .addTo(map);
 //LIC Artists
 const marker5 = new mapboxgl.Marker({
-    color: 'purple',
+    color: '#982649',
 })
     .setLngLat([-73.93639, 40.74245])
     .setPopup(popup5)
     .addTo(map);
 //Trader Joe's
 const marker6 = new mapboxgl.Marker({
-    color: 'yellow',
+    color: '#95D9C3',
 })
     .setLngLat([-73.94449, 40.74645])
     .setPopup(popup6)
     .addTo(map);
 //Queens Public Library at Hunter's Point
 const marker7 = new mapboxgl.Marker({
-    color: 'blue',
+    color: '#F0803C',
 })
     .setLngLat([-73.95804, 40.74528])
     .setPopup(popup7)
     .addTo(map);
 //Queens Public Library at LIC
 const marker8 = new mapboxgl.Marker({
-    color: 'blue',
+    color: '#F0803C',
 })
     .setLngLat([ -73.93915, 40.75766])
     .setPopup(popup8)
     .addTo(map);
 //Murray Playground
 const marker9 = new mapboxgl.Marker({
-    color: 'green',
+    color: '#073B3A',
 })
     .setLngLat([-73.94876, 40.74721])
     .setPopup(popup9)
     .addTo(map);
 //Hunter's Point South Park
 const marker10 = new mapboxgl.Marker({
-    color: 'green',
+    color: '#073B3A',
 })
     .setLngLat([-73.96220, 40.73893])
     .setPopup(popup10)
     .addTo(map);
 //Gantry Plaza
 const marker11 = new mapboxgl.Marker({
-    color: 'green',
+    color: '#073B3A',
 })
     .setLngLat([-73.96066, 40.74202])
     .setPopup(popup11)
     .addTo(map);
 //Aviation High School
 const marker12 = new mapboxgl.Marker({
-    color: 'orange',
+    color: '#3629D2',
 })
     .setLngLat([-73.92959, 40.74327])
     .setPopup(popup12)
     .addTo(map);
 //Frank Sinatra High School
 const marker13 = new mapboxgl.Marker({
-    color: 'orange',
+    color: '#3629D2',
 })
     .setLngLat([-73.92518, 40.75612])
     .setPopup(popup13)
     .addTo(map);
 //Queensbridge Park
 const marker14 = new mapboxgl.Marker({
-    color: 'green',
+    color: '#073B3A',
 })
     .setLngLat([-73.94856, 40.75625])
     .setPopup(popup14)
